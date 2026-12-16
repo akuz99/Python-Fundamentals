@@ -27,5 +27,5 @@ print(" ".join(final_result))
 #
 #
 # final_result = characters_in_range(ord(first_char), ord(second_char))
-# print(final_result.rstrip())
+# print(final_result.strip())
 
