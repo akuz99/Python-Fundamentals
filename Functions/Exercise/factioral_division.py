@@ -1,18 +1,13 @@
-def factorial_division(first, second: int) -> int:
-    factorial_sum_first = 1
-    factorial_sum_second = 1
-    for digit in range(first, 1, -1):
-         factorial_sum_first *= digit
-
-
-    for digit in range(second, 1, -1):
-        factorial_sum_second *= digit
-
-    return factorial_sum_first / factorial_sum_second
+def factorial_division(number: int) -> int:
+    for current_number in range(number -1, 1, -1):
+         number *=current_number
+    return number
 
 
 first_number = int(input())
 second_number = int(input())
-result = factorial_division(first_number, second_number)
+first_result = factorial_division(first_number)
+second_result = factorial_division(second_number)
+result = first_result / second_result
 
 print(f"{result:.2f}")
